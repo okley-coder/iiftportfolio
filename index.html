@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IIFT Subhash Nagar — Student Portfolio</title>
+<meta name="description" content="A sketchbook of student work from IIFT Subhash Nagar, Delhi — fashion designing, interior designing, textile and more.">
+<meta name="theme-color" content="#d9c7a3">
+<meta property="og:title" content="IIFT Subhash Nagar — Student Portfolio">
+<meta property="og:description" content="Fashion illustration, pattern making, embroidery, styling, interior design and runway shows at IIFT Subhash Nagar.">
+<meta property="og:image" content="images/hero.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✂️</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Permanent+Marker&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --desk:#d9c7a3; --paper:#fffdf6; --ink:#2b2b2b; --muted:#6d6657;
+  --accent:#e4572e; --pencil:#2e6fe4; --hi:#ffd84d; --kraft:#b98e5c;
+  --hand:'Caveat',cursive; --marker:'Permanent Marker',cursive; --body:'Inter',sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  background:var(--desk);
+  background-image:radial-gradient(rgba(0,0,0,.08) 1px,transparent 1px);
+  background-size:22px 22px;
+  color:var(--ink);font-family:var(--body);line-height:1.6;padding:40px 16px 120px;
+}
+img{max-width:100%;display:block}
+
+/* ---------- PAGE (a sheet of the sketchbook) ---------- */
+.page{
+  position:relative;max-width:1100px;margin:0 auto 64px;background:var(--paper);
+  padding:60px 56px 70px 96px;border-radius:4px;
+  box-shadow:0 2px 0 #fff inset,0 18px 40px rgba(60,40,10,.25),0 2px 6px rgba(60,40,10,.2);
+  background-image:radial-gradient(rgba(0,0,0,.06) 1px,transparent 1px);background-size:20px 20px;
+}
+/* spiral holes */
+.page::before{
+  content:"";position:absolute;left:20px;top:24px;bottom:24px;width:30px;
+  background:radial-gradient(circle at 50% 50%,#9a8760 0 5px,#6c5b3a 6px,transparent 7px) repeat-y;
+  background-size:30px 46px;
+}
+/* red margin line */
+.page::after{content:"";position:absolute;left:72px;top:0;bottom:0;width:2px;background:rgba(228,87,46,.28)}
+.pgnum{position:absolute;right:28px;bottom:18px;font-family:var(--hand);font-size:26px;color:var(--muted)}
+
+.kicker{font-family:var(--marker);font-size:15px;letter-spacing:.08em;color:var(--accent);transform:rotate(-1.5deg);display:inline-block;margin-bottom:6px}
+h2.h{font-family:var(--hand);font-weight:700;font-size:clamp(44px,7vw,92px);line-height:.95;margin-bottom:10px}
+.mark{background:linear-gradient(transparent 58%,var(--hi) 58% 92%,transparent 92%);padding:0 6px}
+.squiggle{display:block;width:180px;height:14px;margin:6px 0 22px;color:var(--accent)}
+p.lead{font-size:clamp(15px,1.5vw,18px);max-width:640px;color:#444}
+.hand{font-family:var(--hand);font-size:26px;color:var(--pencil);line-height:1.2}
+
+/* ---------- COVER ---------- */
+.cover{
+  min-height:92vh;display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;
+  background:var(--kraft);background-image:radial-gradient(rgba(0,0,0,.12) 1px,transparent 1px);background-size:6px 6px;
+  color:#fff8e8;border:3px dashed rgba(255,248,232,.55);outline:14px solid var(--kraft);outline-offset:-26px;
+}
+.cover::after{display:none}
+.cover .label{
+  background:var(--paper);color:var(--ink);padding:28px 30px;max-width:560px;transform:rotate(-2deg);
+  box-shadow:0 8px 18px rgba(0,0,0,.3);position:relative;
+}
+.cover .label::before{content:"";position:absolute;top:-14px;left:40%;width:110px;height:28px;background:rgba(255,216,77,.75);transform:rotate(3deg)}
+.cover .label small{font-family:var(--marker);letter-spacing:.1em;color:var(--accent);font-size:14px}
+.cover .label h1{font-family:var(--hand);font-size:clamp(54px,8.5vw,118px);line-height:.88;font-weight:700}
+.cover .label h1 em{color:var(--pencil);font-style:normal}
+.cover .label p{font-family:var(--hand);font-size:28px;color:var(--muted);margin-top:8px}
+.cover .scroll{margin-top:34px;font-family:var(--hand);font-size:28px;animation:bob 1.8s infinite}
+@keyframes bob{50%{transform:translateY(10px)}}
+
+/* ---------- POLAROID ---------- */
+.pol{
+  --r:-1.5deg;--ar:4/5;
+  background:#fff;padding:12px 12px 14px;box-shadow:0 10px 22px rgba(0,0,0,.2);transform:rotate(var(--r));
+  position:relative;transition:transform .35s,box-shadow .35s;cursor:zoom-in;
+}
+.pol:hover{transform:rotate(0) scale(1.03);box-shadow:0 18px 34px rgba(0,0,0,.3);z-index:3}
+.pol::before{content:"";position:absolute;top:-12px;left:50%;width:84px;height:24px;margin-left:-42px;background:rgba(255,216,77,.72);transform:rotate(-3deg)}
+.pol .frame{aspect-ratio:var(--ar);background:#eee;overflow:hidden}
+.pol img{width:100%;height:100%;object-fit:cover}
+.pol figcaption{font-family:var(--hand);font-size:24px;line-height:1.1;padding-top:10px;text-align:center}
+.pol figcaption small{display:block;font-family:var(--body);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+.pol .ph-empty{
+  width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;padding:14px;
+  font-family:var(--hand);font-size:24px;color:var(--muted);
+  background:repeating-linear-gradient(45deg,#f3ecd9 0 10px,#fbf6e8 10px 20px);
+}
+.cover .pol{--r:3deg;--ar:4/5;max-width:380px;justify-self:center}
+.cover .pol figcaption{color:var(--ink)}
+
+/* masonry */
+.masonry{columns:3 250px;column-gap:30px;margin-top:30px}
+.masonry .pol{break-inside:avoid;margin:0 0 34px}
+.masonry .pol:nth-child(3n+1){--r:-1.8deg}
+.masonry .pol:nth-child(3n+2){--r:1.5deg}
+.masonry .pol:nth-child(3n){--r:-.6deg}
+.masonry .pol:nth-child(4n+1){--ar:3/4}
+.masonry .pol:nth-child(4n+2){--ar:1/1}
+.masonry .pol:nth-child(4n+3){--ar:4/5}
+.masonry .pol:nth-child(4n){--ar:4/3}
+
+/* reveal */
+.rv{opacity:0;translate:0 26px;transition:opacity .8s,translate .8s}
+.rv.in{opacity:1;translate:0 0}
+
+/* ---------- ABOUT ---------- */
+.about-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:start}
+.about-photos{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.about-photos .pol:first-child{grid-column:span 2;--ar:16/10}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px;margin-top:34px}
+.stat{border:2px dashed var(--pencil);border-radius:10px;padding:14px 16px;transform:rotate(-1deg)}
+.stat:nth-child(2){transform:rotate(1.2deg)}
+.stat b{font-family:var(--hand);font-size:52px;color:var(--accent);display:block;line-height:1}
+.stat span{font-size:13px;color:var(--muted)}
+
+/* ---------- DIRECTOR ---------- */
+.dir-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:50px;align-items:center}
+.dir-grid .pol{--ar:4/5;--r:-2deg;max-width:340px;justify-self:center;width:100%}
+
+/* ---------- COURSE INDEX CARDS ---------- */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:26px;margin-top:30px}
+.card{
+  background:#fff;padding:22px 22px 20px;border-radius:3px;box-shadow:0 6px 14px rgba(0,0,0,.14);
+  background-image:repeating-linear-gradient(transparent 0 27px,rgba(46,111,228,.16) 27px 28px);
+  border-top:4px solid var(--accent);transform:rotate(var(--r,0deg));
+}
+.card:nth-child(odd){--r:-.8deg}.card:nth-child(even){--r:.9deg}
+.card h3{font-family:var(--hand);font-size:34px;line-height:1;margin-bottom:8px}
+.card p{font-size:14px;color:#444}
+.note-line{margin-top:30px;font-family:var(--hand);font-size:28px;color:var(--pencil)}
+
+/* ---------- PROCESS ---------- */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:22px;margin-top:32px;counter-reset:s}
+.step{position:relative;padding:20px 16px 16px;background:#fff;box-shadow:0 6px 14px rgba(0,0,0,.12);border-radius:4px;counter-increment:s}
+.step::before{
+  content:counter(s);position:absolute;top:-18px;left:-10px;width:44px;height:44px;border-radius:50%;
+  background:var(--accent);color:#fff;font-family:var(--hand);font-size:30px;font-weight:700;display:grid;place-items:center;transform:rotate(-8deg)
+}
+.step h3{font-family:var(--hand);font-size:30px;margin:6px 0 2px}
+.step p{font-size:13.5px;color:#555}
+
+/* ---------- FACILITIES / CHECKLIST ---------- */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.check{list-style:none;margin-top:12px}
+.check li{font-family:var(--hand);font-size:30px;line-height:1.15;padding:4px 0 4px 40px;position:relative}
+.check li::before{content:"✓";position:absolute;left:0;top:2px;color:var(--accent);font-size:34px;font-weight:700}
+.check li small{display:block;font-family:var(--body);font-size:13px;color:var(--muted);margin-top:2px}
+
+/* ---------- VOICES ---------- */
+.voices{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:26px;margin-top:28px}
+.sticky{background:var(--hi);padding:26px 22px;font-family:var(--hand);font-size:27px;line-height:1.15;box-shadow:0 10px 18px rgba(0,0,0,.2);transform:rotate(var(--r,-2deg))}
+.sticky:nth-child(2n){--r:2deg;background:#ffb3c1}.sticky:nth-child(3n){--r:-1deg;background:#b8e6ff}
+.sticky b{display:block;margin-top:12px;font-family:var(--body);font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+
+/* ---------- ADMISSION ---------- */
+.path{display:grid;gap:18px;margin-top:26px;max-width:760px}
+.path div{display:flex;gap:18px;align-items:flex-start}
+.path .n{flex:none;width:52px;height:52px;border-radius:50%;border:3px solid var(--accent);display:grid;place-items:center;font-family:var(--hand);font-size:34px;color:var(--accent);transform:rotate(-6deg)}
+.path h3{font-family:var(--hand);font-size:32px;line-height:1}
+.path p{font-size:14px;color:#555}
+
+/* ---------- CONTACT ---------- */
+.contact-grid{display:grid;grid-template-columns:1fr 1.1fr;gap:40px;align-items:start;margin-top:20px}
+.info{display:grid;gap:18px}
+.info .row{display:flex;gap:14px}
+.info .ic{flex:none;width:44px;height:44px;border-radius:50%;background:var(--hi);display:grid;place-items:center;font-size:20px;transform:rotate(-6deg)}
+.info small{display:block;font-family:var(--marker);font-size:12px;letter-spacing:.1em;color:var(--accent)}
+.info a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
+.map{border:10px solid #fff;box-shadow:0 12px 26px rgba(0,0,0,.25);transform:rotate(1deg);background:#fff}
+.map iframe{width:100%;height:340px;border:0;display:block}
+.btns{display:flex;flex-wrap:wrap;gap:14px;margin-top:26px}
+.btn{font-family:var(--hand);font-size:30px;font-weight:700;padding:6px 26px;border:3px solid var(--ink);border-radius:60px 20px 60px 20px;text-decoration:none;color:var(--ink);background:#fff;box-shadow:4px 4px 0 var(--ink);transition:.2s}
+.btn:hover{transform:translate(2px,2px);box-shadow:2px 2px 0 var(--ink)}
+.btn.call{background:var(--hi)}.btn.wa{background:#b9f3c9}
+.thanks{margin-top:50px;text-align:center;font-family:var(--hand);font-size:clamp(34px,5vw,60px);color:var(--pencil);transform:rotate(-1.5deg)}
+
+/* ---------- FOOTER CREDIT ---------- */
+.credit{text-align:center;font-family:var(--hand);font-size:28px;color:#5d5340;margin:-16px 0 0;letter-spacing:.02em}
+.credit b{font-weight:700;letter-spacing:.08em}
+.credit a{color:inherit;text-decoration:none}
+.credit small{display:block;font-family:var(--body);font-size:12px;font-weight:600;letter-spacing:.18em;text-transform:uppercase;margin-top:2px}
+
+/* ---------- FLOATING BITS ---------- */
+#ribbon{
+  position:fixed;top:0;right:22px;width:54px;padding:14px 0 26px;background:var(--accent);color:#fff;text-align:center;z-index:30;
+  font-family:var(--hand);font-size:22px;line-height:1;clip-path:polygon(0 0,100% 0,100% 100%,50% 86%,0 100%);box-shadow:0 4px 10px rgba(0,0,0,.3)
+}
+#ribbon b{display:block;font-size:30px}
+#quick{position:fixed;right:18px;bottom:18px;z-index:30;display:flex;flex-direction:column;gap:10px}
+#quick a{font-family:var(--hand);font-size:26px;font-weight:700;text-decoration:none;color:var(--ink);background:var(--hi);padding:8px 18px;box-shadow:0 8px 14px rgba(0,0,0,.28);transform:rotate(-3deg)}
+#quick a.wa{background:#b9f3c9;transform:rotate(2deg)}
+#lb{position:fixed;inset:0;background:rgba(20,14,6,.93);display:none;align-items:center;justify-content:center;flex-direction:column;gap:12px;z-index:50;cursor:zoom-out}
+#lb.open{display:flex}
+#lb img{max-width:92vw;max-height:82vh;border:12px solid #fff;box-shadow:0 20px 50px #000}
+#lb p{font-family:var(--hand);font-size:30px;color:#fff}
+#lb span{position:absolute;top:18px;right:26px;color:#fff;font-size:36px;font-family:var(--hand)}
+
+@media (max-width:860px){
+  .page{padding:40px 22px 60px 46px}
+  .page::before{left:6px;width:24px;background-size:24px 40px}
+  .page::after{left:34px}
+  .cover,.about-grid,.two,.contact-grid,.dir-grid{grid-template-columns:1fr}
+  .cover{min-height:auto;padding-top:60px}
+  .masonry{columns:2 150px;column-gap:16px}
+  .pol{padding:8px 8px 10px}.pol figcaption{font-size:19px}
+  #ribbon{right:8px;width:44px;font-size:18px}
+  #quick{flex-direction:row;right:10px;bottom:10px;gap:6px}
+  #quick a{font-size:18px;padding:3px 10px}
+}
+</style>
+</head>
+<body>
+
+<div id="ribbon"><span>page</span><b>00</b></div>
+<div id="quick"></div>
+<main id="book"></main>
+<footer class="credit" id="credit"></footer>
+<div id="lb"><span>✕</span><img alt=""><p></p></div>
+
+<script>
+/* ==========================================================================
+   EDIT HERE  —  everything on the page comes from this section
+   ==========================================================================
+   IMAGES: put your photos in the "images" folder next to this file and use the
+   same file names listed below. If a photo is missing, a sketch placeholder
+   is shown instead, so the page never looks broken.
+   ========================================================================== */
+
+const CONFIG = {
+  short:   "IIFT",
+  branch:  "Subhash Nagar",
+  full:    "International Institute of Fashion Technology",
+  tagline: "Sketch it. Stitch it. Show it.",
+  year:    "Student Portfolio 2026",
+
+  // ---- CONTACT (taken from the IIFT Subhash Nagar poster) ----
+  // Leave any value as "" and that row is hidden automatically.
+  address:   "D-90, Ajay Enclave, Subhash Nagar, New Delhi – 110027",
+  landmark:  "",                           // optional: nearest metro station / landmark
+  phone:     "8796564400",
+  whatsapp:  "",                           // empty = uses the same number as phone
+  email:     "",                           // add when you have it
+  hours:     "",                           // add timings when you have them
+  instagram: "https://www.instagram.com/iiftsubhashnagar",
+  facebook:  "",
+  youtube:   "",
+  website:   "",
+
+  // ---- FOOTER CREDIT (small line at the very end of the page) ----
+  credit:     "OKLEY",                     // shows as "Portfolio by OKLEY"; set to "" to hide
+  creditLink: "",                          // leave empty = plain text, no link to any website
+  creditSub:  "AI and Digital Marketing Agency",   // small line under OKLEY; set to "" to hide
+
+  // ---- DIRECTOR (fill these in; the row stays hidden while the name is empty) ----
+  director:      "Ms. Preeti Aggarwal",
+  directorTitle: "Director, IIFT Subhash Nagar",
+  directorInsta: "",                       // handle only, e.g. "yourhandle" (no @, no link)
+  directorMessage: "",                     // optional: her own welcome note (only add words she has approved)
+
+  mapQuery:  "IIFT D-90 Ajay Enclave Subhash Nagar New Delhi 110027"   // what Google Maps should search for
+};
+
+const ABOUT =
+  "IIFT — the International Institute of Fashion Technology — has been training designers since 1990. " +
+  "At our Subhash Nagar centre, students learn by doing: sketching ideas, making patterns, stitching real garments, " +
+  "styling shoots and walking their own collections on the runway. This sketchbook is a peek into the world of fashion and design we teach.";
+
+const STATS = [                      // edit or delete freely
+  ["1990",   "year IIFT was founded"],
+  ["3",      "levels: certificate, diploma, degree*"],
+  ["100%",   "hands-on, practical learning"]
+];
+
+const COURSES = [
+  ["Fashion Designing",      "Sketching, fabric study, draping, pattern making, garment construction and building your own collection."],
+  ["Interior Designing",     "Space planning, materials, colour, lighting, 2D drawings, 3D visualisation and live project work."],
+  ["Textile Designing",      "Fabrics, prints, weaves, surface ornamentation and developing textiles for fashion and home."],
+  ["Apparel Merchandising",  "Sourcing, costing, buying, retail and the business side of fashion."],
+  ["Jewellery & Accessories","Designing jewellery, bags, footwear and styling accessories that finish a look."],
+  ["CAD & Fashion Graphics", "Digital illustration, design software, portfolio presentation and techpacks."]
+];
+const COURSE_NOTE = "*Certificate, diploma and degree-level options vary by course — call us to confirm what is running at Subhash Nagar.";
+
+const PROCESS = [
+  ["Sketch",  "Ideas become croquis, mood boards and colour stories."],
+  ["Pattern", "Measurements turn into precise paper patterns."],
+  ["Stitch",  "Fabric is cut, draped and sewn into real garments."],
+  ["Style",   "Accessories, makeup and photography complete the look."],
+  ["Show",    "Collections walk the ramp in front of an audience."]
+];
+
+/* Each photo: [ "file name inside /images", "caption", "credit (optional)", "width/height ratio" ] */
+const GALLERIES = [
+  { id:"illustration", kicker:"Chapter 01", title:"Fashion Illustration", mark:"Illustration",
+    text:"Every design begins on paper: croquis, figure drawing, colour rendering and hand-finished sketches.",
+    items:[
+      ["illustration-1.jpg","Gown illustration with floral appliqué","","0.79"],
+      ["illustration-2.jpg","Watercolour fashion figure","","0.78"],
+      ["illustration-3.jpg","Illustration wall display","","0.75"],
+      ["illustration-4.jpg","Figure drawing and croquis notes","","0.70"],
+      ["illustration-5.jpg","Hand sketching a design","","1.51"],
+      ["illustration-6.jpg","Colour-pencil outfit sketches","","1.50"],
+      ["illustration-7.jpg","Designer sketching with fabric swatches","","1.50"],
+      ["illustration-8.jpg","Vintage pattern and sketch references","","0.75"] ]},
+
+  { id:"development", kicker:"Chapter 02", title:"Design Development", mark:"Development",
+    text:"From first ideas to finished boards: sketches, swatches and inspiration brought together in one place.",
+    items:[
+      ["development-1.jpg","Sketchbook, swatches and pencils","","0.70"],
+      ["development-2.jpg","Rendered design sheets","","0.70"],
+      ["development-3.jpg","Colour rendering with pencils","","0.70"],
+      ["development-4.jpg","Design boards and figure cut-outs","","0.70"],
+      ["development-5.jpg","Sketching a look beside fabric samples","","0.70"],
+      ["development-6.jpg","Fabric swatch and inspiration board","","1.50"] ]},
+
+  { id:"construction", kicker:"Chapter 03", title:"Pattern & Construction", mark:"Construction",
+    text:"Pattern drafting, draping and stitching: the craft that turns a sketch into a garment.",
+    items:[
+      ["construction-1.jpg","Dress form with fitted bodice","","0.70"],
+      ["construction-2.jpg","Draping on the mannequin","","1.50"],
+      ["construction-3.jpg","Cutting along the pattern","","0.80"],
+      ["construction-4.jpg","Measuring tape on pattern drafts","","1.33"],
+      ["construction-5.jpg","Pattern templates in the workshop","","0.70"],
+      ["construction-6.jpg","Pattern pieces and toiles","","1.50"],
+      ["construction-7.jpg","Measuring and cutting fabric","","1.50"],
+      ["construction-8.jpg","Machine stitching practice","","1.50"],
+      ["construction-9.jpg","Stitching a garment panel","","0.70"],
+      ["construction-10.jpg","Close-up at the sewing machine","","1.50"],
+      ["construction-11.jpg","Trimming thread at the machine","","1.50"],
+      ["construction-12.jpg","Corset lacing detail","","0.70"],
+      ["construction-13.jpg","Marking and cutting on the mat","","1.50"] ]},
+
+  { id:"embroidery", kicker:"Chapter 04", title:"Embroidery & Surface Craft", mark:"Embroidery",
+    text:"Hand embroidery, block printing and surface detail that give a fabric its character.",
+    items:[
+      ["embroidery-1.jpg","Floral hand-embroidery hoop","","1.00"],
+      ["embroidery-2.jpg","Embroidery in progress","","0.70"],
+      ["embroidery-3.jpg","Oval hoop with floral embroidery","","0.70"],
+      ["embroidery-4.jpg","Botanical embroidery study","","0.75"],
+      ["embroidery-5.jpg","Floral brocade pattern","","0.85"],
+      ["embroidery-6.jpg","Block printing with a carved wooden block","","1.50"],
+      ["embroidery-7.jpg","Carved wooden printing blocks","","1.50"],
+      ["embroidery-8.jpg","Hand-dyed and embroidered cloth","","0.70"],
+      ["embroidery-9.jpg","Embroidered kurta detail","","0.80"],
+      ["embroidery-10.jpg","Embroidery and beadwork detail","","0.70"],
+      ["embroidery-11.jpg","Finishing woven fabric edges","","0.71"] ]},
+
+  { id:"fabrics", kicker:"Chapter 05", title:"Fabrics & Colour", mark:"Colour",
+    text:"Colour, texture and fall: understanding fabric before the first cut.",
+    items:[
+      ["fabrics-1.jpg","Colour-matched fabric swatches","","1.50"],
+      ["fabrics-2.jpg","Suiting fabric folds","","0.75"],
+      ["fabrics-3.jpg","Woven fabric textures","","0.75"],
+      ["fabrics-4.jpg","Textile colour palette","","0.75"],
+      ["fabrics-5.jpg","Suiting swatch book","","0.70"],
+      ["fabrics-6.jpg","Colour reference fan","","1.50"],
+      ["fabrics-7.jpg","Draped fabric study","","0.70"],
+      ["fabrics-8.jpg","Chiffon drape and movement","","0.70"] ]},
+
+  { id:"ethnic", kicker:"Chapter 06", title:"Ethnic & Bridal Styling", mark:"Bridal",
+    text:"Lehengas, sarees, kurtas and bridal looks: styling rooted in tradition.",
+    items:[
+      ["ethnic-1.jpg","Lehenga styling at an arched doorway","","0.70"],
+      ["ethnic-2.jpg","Bridal look in pink and gold","","0.70"],
+      ["ethnic-3.jpg","Bridal styling with mehndi and jewellery","","0.70"],
+      ["ethnic-4.jpg","Traditional styling portrait","","0.70"],
+      ["ethnic-5.jpg","Embroidered kurtas for men","","0.70"],
+      ["ethnic-6.jpg","Embroidered gowns in navy and maroon","","0.70"],
+      ["ethnic-7.jpg","Layered festive gowns","","0.70"],
+      ["ethnic-8.jpg","Peplum top and flared palazzo in mustard","","0.70"],
+      ["ethnic-9.jpg","Anarkali with traditional jewellery","","0.70"],
+      ["ethnic-10.jpg","Festive sarees in a garden setting","","1.50"],
+      ["ethnic-11.jpg","Printed saree drape","","0.70"] ]},
+
+  { id:"contemporary", kicker:"Chapter 07", title:"Contemporary Styling", mark:"Contemporary",
+    text:"Tailoring, co-ords and editorial looks for the modern wardrobe.",
+    items:[
+      ["contemporary-1.jpg","Emerald tailored suit","","0.70"],
+      ["contemporary-2.jpg","Monochrome tailoring editorial","","0.81"],
+      ["contemporary-3.jpg","Black-and-white outerwear study","","0.80"],
+      ["contemporary-4.jpg","Statement coat with red accessory","","0.80"],
+      ["contemporary-5.jpg","Red co-ord set against the sky","","1.47"],
+      ["contemporary-6.jpg","Tiered black couture gown","","1.49"],
+      ["contemporary-7.jpg","Printed co-ord set","","0.70"],
+      ["contemporary-8.jpg","Floral kurta styling","","0.70"],
+      ["contemporary-9.jpg","Printed kurta set styling","","0.70"],
+      ["contemporary-10.jpg","Flowing fabric editorial","","0.70"],
+      ["contemporary-11.jpg","Wardrobe rail styling","","0.70"],
+      ["contemporary-12.jpg","Display mannequin in a printed gown","","0.70"] ]},
+
+  { id:"jewellery", kicker:"Chapter 08", title:"Jewellery & Accessories", mark:"Jewellery",
+    text:"Jewellery design and accessories that complete a look.",
+    items:[
+      ["jewellery-1.jpg","Jewellery and chain assortment","","0.70"],
+      ["jewellery-2.jpg","Jewellery design sketching","","1.29"],
+      ["jewellery-3.jpg","Accessories flat lay","","1.52"] ]},
+
+  { id:"interior", kicker:"Chapter 09", title:"Interior Design", mark:"Interior",
+    text:"Spaces, layouts and sketches from the interior design side of the institute.",
+    items:[
+      ["interior-1.jpg","Contemporary living room design","","1.41"],
+      ["interior-2.jpg","Minimal living space","","1.60"],
+      ["interior-3.jpg","Living room with green accents","","1.00"],
+      ["interior-4.jpg","Wall art and wallpaper styling","","0.70"],
+      ["interior-5.jpg","Interior perspective drawing","","0.70"],
+      ["interior-6.jpg","Interior design sketchbook and plans","","1.60"],
+      ["interior-7.jpg","Architectural sketching at the work desk","","0.70"],
+      ["interior-8.jpg","Concept sketches and layout","","0.70"] ]},
+
+  { id:"materials", kicker:"Chapter 10", title:"Materials & Mood Boards", mark:"Mood Boards",
+    text:"Samples, finishes and mood boards that turn a concept into a real space.",
+    items:[
+      ["materials-1.jpg","Material palette with marble and wood","","1.50"],
+      ["materials-2.jpg","Surface and texture samples","","1.50"],
+      ["materials-3.jpg","Textured materials board","","1.47"],
+      ["materials-4.jpg","Monochrome material study","","1.50"],
+      ["materials-5.jpg","Wood, stone and metal finishes","","1.50"],
+      ["materials-6.jpg","Finish and laminate samples","","1.50"],
+      ["materials-7.jpg","Material swatch fan","","1.50"],
+      ["materials-8.jpg","Selecting fabric samples","","0.70"],
+      ["materials-9.jpg","Colour palette with plan sketches","","0.70"],
+      ["materials-10.jpg","Mood board with material samples","","1.37"],
+      ["materials-11.jpg","Wood finish sample fan","","1.33"],
+      ["materials-12.jpg","Material board in grey and marble","","0.71"],
+      ["materials-13.jpg","Material sample binder","","1.59"],
+      ["materials-14.jpg","Colour and texture mood board","","0.80"] ]},
+
+  { id:"campus", kicker:"Chapter 11", title:"Campus & Studio", mark:"Studio",
+    text:"Studios, drafting tables and workspaces where ideas take shape.",
+    items:[
+      ["campus-1.jpg","Design studio workstations","","1.51"],
+      ["campus-2.jpg","Studio room with pinned drawings","","1.51"],
+      ["campus-3.jpg","Students drawing at the table","","1.50"],
+      ["campus-4.jpg","Drafting a pattern at the workbench","","0.70"],
+      ["campus-5.jpg","Studio wall with design references","","0.70"] ]},
+
+  { id:"events", kicker:"Chapter 12", title:"Runway & Shows", mark:"Runway",
+    text:"Runway shows, showcases and finale walks: the moment a collection meets its audience.",
+    items:[
+      ["events-1.jpg","Group finale on the runway","","1.50"],
+      ["events-2.jpg","Show seen from the audience","","1.50"],
+      ["events-3.jpg","Models in embroidered traditional wear","","1.50"],
+      ["events-4.jpg","Saree on the ramp","","0.70"],
+      ["events-5.jpg","Runway look in layered ruffles","","0.70"],
+      ["events-6.jpg","Runway seen from above","","1.50"],
+      ["events-7.jpg","Bridal lehenga showcase","","1.50"],
+      ["events-8.jpg","Gown with embroidered back on the ramp","","1.50"],
+      ["events-9.jpg","Lehenga walk on the ramp","","1.50"],
+      ["events-10.jpg","Evening gown showcase","","1.50"],
+      ["events-11.jpg","Ivory gown on the ramp","","1.50"],
+      ["events-12.jpg","Festive lehenga walk","","1.50"] ]}
+];
+
+const FACILITIES = [
+  ["Design studio",            "Spacious, well-lit workspace for sketching and drafting"],
+  ["Pattern & stitching lab",  "Industrial machines, dress forms and cutting tables"],
+  ["Computer / CAD lab",       "Design software for illustration, layouts and 3D"],
+  ["Swatch library",           "Fabric, trim and material samples to study and touch"],
+  ["Photo & styling corner",   "Set up your own shoots and lookbooks"],
+  ["Stage for shows",          "Space to present collections to a real audience"]
+];
+
+const ADMISSION = [
+  ["Visit or call us",       "Talk to our counsellor about courses, batches and fees."],
+  ["Meet & show your work",  "Bring any sketches or ideas you have — no experience needed to begin."],
+  ["Fill the form",          "Submit the admission form with the required documents."],
+  ["Join your batch",        "Start your first class and begin your own sketchbook."]
+];
+const ELIGIBILITY = "Eligibility depends on the course (certificate, diploma or degree). Ask our counsellor which one fits you.";
+
+/* Add real student quotes here to show the "Student Voices" page.
+   Leave the list empty ([]) and that page is hidden.
+   Example:  ["Quote text here", "Student name, Course"],           */
+const VOICES = [];
+
+/* ==========================================================================
+   BUILD THE PAGE  (you don't need to edit anything below this line)
+   ========================================================================== */
+const $ = s => document.querySelector(s);
+const digits = s => (s||"").replace(/\D/g,"");
+const IMG = f => "images/" + f;
+const local = ["","localhost","127.0.0.1"].includes(location.hostname);
+const squig = `<svg class="squiggle" viewBox="0 0 180 14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"><path d="M3 8 Q 15 0 27 8 T 51 8 T 75 8 T 99 8 T 123 8 T 147 8 T 177 8"/></svg>`;
+
+const pol = ([file,cap,who,ratio]) => `
+  <figure class="pol rv" data-full="${IMG(file)}" data-cap="${cap}"${ratio?` style="--ar:${ratio}"`:""}>
+    <div class="frame"><img class="ph-img" src="${IMG(file)}" alt="${cap}" loading="lazy" decoding="async" data-file="${file}"></div>
+    <figcaption>${cap}${who?`<small>by ${who}</small>`:""}</figcaption>
+  </figure>`;
+
+const phone = digits(CONFIG.phone);
+const hasPhone = phone.length >= 10;
+const waNum = digits(CONFIG.whatsapp) || phone;
+const waFull = waNum.length === 10 ? "91"+waNum : waNum;
+
+let h = "";
+
+/* COVER */
+h += `
+<section class="page cover" id="cover">
+  <div>
+    <div class="label">
+      <small>${CONFIG.year.toUpperCase()}</small>
+      <h1>${CONFIG.short}<br><em>${CONFIG.branch}</em></h1>
+      <p>${CONFIG.tagline}</p>
+    </div>
+    <div class="scroll">turn the page ↓</div>
+  </div>
+  ${pol(["hero.jpg","Inspiring Creativity","","4/5"])}
+</section>`;
+
+/* DIRECTOR (page 2) */
+if (CONFIG.director) {
+  const dInsta = (CONFIG.directorInsta||"").replace(/^@/,"");
+  h += `
+<section class="page" id="director">
+  <div class="dir-grid">
+    ${pol(["director.jpg", CONFIG.director])}
+    <div class="rv">
+      <span class="kicker">meet the director</span>
+      <h2 class="h" style="font-size:clamp(40px,6vw,78px)"><span class="mark">${CONFIG.director}</span></h2>${squig}
+      <p class="hand">${CONFIG.directorTitle}</p>
+      <p class="lead" style="margin-top:14px">${CONFIG.full} · Estd. 1990</p>
+      ${CONFIG.directorMessage ? `<p class="lead" style="margin-top:18px">“${CONFIG.directorMessage}”</p>` : ""}
+      ${dInsta ? `<p class="note-line"><a href="https://www.instagram.com/${dInsta}" target="_blank" rel="noopener" style="color:inherit">@${dInsta}</a></p>` : ""}
+    </div>
+  </div>
+</section>`;
+}
+
+/* ABOUT */
+h += `
+<section class="page" id="about">
+  <div class="about-grid">
+    <div class="rv">
+      <span class="kicker">hello!</span>
+      <h2 class="h">About <span class="mark">${CONFIG.short}</span></h2>${squig}
+      <p class="lead">${ABOUT}</p>
+      <div class="stats">${STATS.map(s=>`<div class="stat"><b>${s[0]}</b><span>${s[1]}</span></div>`).join("")}</div>
+      <p class="note-line">${CONFIG.full}</p>
+    </div>
+    <div class="about-photos">
+      ${pol(["about-1.jpg","Learning in the computer lab","","16/10"])}
+      ${pol(["about-2.jpg","Sketching together","","4/5"])}
+      ${pol(["about-3.jpg","Showtime on the ramp","","4/3"])}
+    </div>
+  </div>
+</section>`;
+
+/* COURSES */
+h += `
+<section class="page" id="courses">
+  <span class="kicker">what you can study</span>
+  <h2 class="h rv">Our <span class="mark">Courses</span></h2>${squig}
+  <div class="cards">${COURSES.map(c=>`<div class="card rv"><h3>${c[0]}</h3><p>${c[1]}</p></div>`).join("")}</div>
+  <p class="note-line rv">${COURSE_NOTE}</p>
+</section>`;
+
+/* PROCESS */
+h += `
+<section class="page" id="process">
+  <span class="kicker">how a design is born</span>
+  <h2 class="h rv">From <span class="mark">sketch</span> to runway</h2>${squig}
+  <div class="steps">${PROCESS.map(s=>`<div class="step rv"><h3>${s[0]}</h3><p>${s[1]}</p></div>`).join("")}</div>
+</section>`;
+
+/* GALLERIES */
+GALLERIES.forEach(g => {
+  h += `
+<section class="page" id="${g.id}">
+  <span class="kicker">${g.kicker}</span>
+  <h2 class="h rv">${g.title.replace(g.mark, `<span class="mark">${g.mark}</span>`)}</h2>${squig}
+  <p class="lead rv">${g.text}</p>
+  <div class="masonry">${g.items.map(pol).join("")}</div>
+</section>`;
+});
+
+/* FACILITIES + WHY */
+h += `
+<section class="page" id="facilities">
+  <div class="two">
+    <div class="rv">
+      <span class="kicker">where we work</span>
+      <h2 class="h">Our <span class="mark">Facilities</span></h2>${squig}
+      <ul class="check">${FACILITIES.map(f=>`<li>${f[0]}<small>${f[1]}</small></li>`).join("")}</ul>
+    </div>
+    <div class="rv">
+      <span class="kicker">why students pick us</span>
+      <h2 class="h">Why <span class="mark">${CONFIG.short}</span>?</h2>${squig}
+      <ul class="check">
+        <li>Practical, project-based classes<small>Learn by making real garments and real portfolios.</small></li>
+        <li>Fashion shows &amp; exhibitions<small>Present your work to a live audience.</small></li>
+        <li>Industry-linked learning<small>Workshops, visits and guest sessions.</small></li>
+        <li>Guidance for every level<small>Beginners welcome — we start from the basics.</small></li>
+      </ul>
+    </div>
+  </div>
+</section>`;
+
+/* VOICES (hidden if empty) */
+if (VOICES.length) h += `
+<section class="page" id="voices">
+  <span class="kicker">in their words</span>
+  <h2 class="h rv">Student <span class="mark">Voices</span></h2>${squig}
+  <div class="voices">${VOICES.map(v=>`<div class="sticky rv">“${v[0]}”<b>${v[1]}</b></div>`).join("")}</div>
+</section>`;
+
+/* ADMISSION */
+h += `
+<section class="page" id="admission">
+  <span class="kicker">ready to start?</span>
+  <h2 class="h rv">How to <span class="mark">Join</span></h2>${squig}
+  <div class="path">${ADMISSION.map((a,i)=>`<div class="rv"><span class="n">${i+1}</span><span><h3>${a[0]}</h3><p>${a[1]}</p></span></div>`).join("")}</div>
+  <p class="note-line rv">${ELIGIBILITY}</p>
+</section>`;
+
+/* CONTACT */
+const row = (ic,label,val) => val ? `<div class="row"><span class="ic">${ic}</span><div><small>${label}</small>${val}</div></div>` : "";
+const socials = [["Instagram",CONFIG.instagram],["Facebook",CONFIG.facebook],["YouTube",CONFIG.youtube],["Website",CONFIG.website]]
+  .filter(s=>s[1]).map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(" &nbsp;·&nbsp; ");
+
+h += `
+<section class="page" id="contact">
+  <span class="kicker">come say hi</span>
+  <h2 class="h rv">Visit <span class="mark">${CONFIG.short} ${CONFIG.branch}</span></h2>${squig}
+  <div class="contact-grid">
+    <div class="info rv">
+      ${row("📍","ADDRESS",CONFIG.address + (CONFIG.landmark?`<br><span style="color:var(--muted);font-size:14px">${CONFIG.landmark}</span>`:""))}
+      ${row("📞","CALL US",hasPhone?`<a href="tel:+${phone.length===10?"91"+phone:phone}">${CONFIG.phone}</a>`:CONFIG.phone)}
+      ${row("✉️","EMAIL",CONFIG.email?`<a href="mailto:${CONFIG.email}">${CONFIG.email}</a>`:"")}
+      ${row("🕒","TIMINGS",CONFIG.hours)}
+      ${row("🎓","DIRECTOR",CONFIG.director?`<b style="font-family:var(--hand);font-size:30px;line-height:1">${CONFIG.director}</b><br><span style="color:var(--muted);font-size:14px">${CONFIG.directorTitle}</span>${CONFIG.directorInsta?`<br><a href="https://www.instagram.com/${CONFIG.directorInsta.replace(/^@/,"")}" target="_blank" rel="noopener">@${CONFIG.directorInsta.replace(/^@/,"")}</a>`:""}`:"")}
+      ${row("📸","INSTAGRAM",CONFIG.instagram?`<a href="${CONFIG.instagram}" target="_blank" rel="noopener">@iiftsubhashnagar</a>`:"")}
+      ${row("🔗","FOLLOW US",[["Facebook",CONFIG.facebook],["YouTube",CONFIG.youtube],["Website",CONFIG.website]].filter(s=>s[1]).map(s=>`<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(" &nbsp;·&nbsp; "))}
+      <div class="btns">
+        ${hasPhone?`<a class="btn call" href="tel:+${phone.length===10?"91"+phone:phone}">Call now</a>`:""}
+        ${waFull.length>=10?`<a class="btn wa" href="https://wa.me/${waFull}?text=${encodeURIComponent("Hi, I saw the "+CONFIG.short+" "+CONFIG.branch+" portfolio and want to know about admissions.")}" target="_blank" rel="noopener">WhatsApp</a>`:""}
+      </div>
+    </div>
+    <div class="map rv"><iframe loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(CONFIG.mapQuery)}&output=embed" title="Map"></iframe></div>
+  </div>
+  <p class="note-line rv" style="text-align:center">Admissions open 2026 · Estd. 1990</p>
+  <p class="thanks">Inspiring Creativity · Shaping Careers · Building Futures ✂️</p>
+</section>`;
+
+$("#book").innerHTML = h;
+
+/* footer credit */
+if (CONFIG.credit) {
+  const who = CONFIG.creditLink
+    ? `<a href="${CONFIG.creditLink}" target="_blank" rel="noopener">${CONFIG.credit}</a>`
+    : CONFIG.credit;
+  $("#credit").innerHTML = `Portfolio by <b>${who}</b>` + (CONFIG.creditSub ? `<small>${CONFIG.creditSub}</small>` : "");
+}
+
+/* page numbers */
+const pages = [...document.querySelectorAll(".page")];
+pages.forEach((p,i)=>{ if(i>0){ const n=document.createElement("div"); n.className="pgnum"; n.textContent="– "+String(i).padStart(2,"0")+" –"; p.appendChild(n);} });
+
+/* quick call buttons */
+if (hasPhone || waFull.length>=10) {
+  $("#quick").innerHTML =
+    (hasPhone?`<a href="tel:+${phone.length===10?"91"+phone:phone}">Call</a>`:"") +
+    (waFull.length>=10?`<a class="wa" href="https://wa.me/${waFull}" target="_blank" rel="noopener">WhatsApp</a>`:"");
+}
+
+/* missing images -> sketch placeholder */
+document.addEventListener("error", e=>{
+  const t=e.target; if(!t.classList||!t.classList.contains("ph-img")) return;
+  const hint = local ? `<br><small style="font-size:13px;font-family:Inter">add images/${t.dataset.file}</small>` : "";
+  const tile = t.closest(".pol");               // grab it BEFORE the image is replaced
+  t.parentNode.innerHTML = `<div class="ph-empty"><span>${t.alt}${hint}</span></div>`;
+  if (tile) tile.dataset.empty = "1";
+}, true);
+
+/* reveal on scroll */
+const io = new IntersectionObserver(es=>es.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add("in"); io.unobserve(e.target);} }),{threshold:.12});
+document.querySelectorAll(".rv").forEach(el=>io.observe(el));
+
+/* page ribbon */
+const ribbon = $("#ribbon b");
+const po = new IntersectionObserver(es=>es.forEach(e=>{
+  if(e.isIntersecting){ ribbon.textContent = String(pages.indexOf(e.target)).padStart(2,"0"); }
+}),{rootMargin:"-45% 0px -45% 0px"});
+pages.forEach(p=>po.observe(p));
+
+/* lightbox with arrow keys */
+const lb=$("#lb"), lbImg=lb.querySelector("img"), lbCap=lb.querySelector("p");
+let list=[], cur=0;
+function show(i){ cur=(i+list.length)%list.length; const f=list[cur]; lbImg.src=f.dataset.full; lbCap.textContent=f.dataset.cap; lb.classList.add("open"); }
+document.addEventListener("click", e=>{
+  const f=e.target.closest(".pol"); if(!f||f.dataset.empty) return;
+  list=[...document.querySelectorAll(".pol")].filter(x=>!x.dataset.empty);
+  show(list.indexOf(f));
+});
+lb.addEventListener("click",()=>lb.classList.remove("open"));
+document.addEventListener("keydown",e=>{
+  if(!lb.classList.contains("open")) return;
+  if(e.key==="Escape") lb.classList.remove("open");
+  if(e.key==="ArrowRight") show(cur+1);
+  if(e.key==="ArrowLeft")  show(cur-1);
+});
+
+/* reminder in the console if placeholders are still there */
+if (/X{4,}|example\.com|Add /.test(JSON.stringify(CONFIG)))
+  console.warn("IIFT portfolio: replace the placeholder contact details in CONFIG before publishing.");
+</script>
+</body>
+</html>
