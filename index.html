@@ -212,6 +212,19 @@ p.lead{font-size:clamp(15px,1.5vw,18px);max-width:640px;color:#444}
   #quick{flex-direction:row;right:10px;bottom:10px;gap:6px}
   #quick a{font-size:18px;padding:3px 10px}
 }
+
+/* ---------- SMALL PHONES ---------- */
+.cover>*,.about-grid>*,.two>*,.contact-grid>*,.dir-grid>*,.about-photos>*,.path span{min-width:0}
+.cards{grid-template-columns:repeat(auto-fill,minmax(min(280px,100%),1fr))}
+@media (max-width:600px){ #ribbon{display:none} }
+@media (max-width:420px){
+  body{padding-left:10px;padding-right:10px}
+  h2.h{font-size:36px;overflow-wrap:break-word}
+  .cover{padding-left:40px;padding-right:18px}
+  .cover .label{padding:22px 18px}
+  .cover .label h1{font-size:46px}
+  .about-photos{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:14px}
+}
 </style>
 </head>
 <body>
